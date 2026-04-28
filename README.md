@@ -101,7 +101,7 @@ Because FairCheck is a completely client-side application, getting it running lo
    cd faircheck
    ```
 3. **Run the App:**
-   Simply double-click the `index.html` file to open it in any modern web browser. No local server, npm installs, or build processes are required!
+   Simply double-click the `Faircheck.html` file to open it in any modern web browser. No local server, npm installs, or build processes are required!
 
 ---
 
