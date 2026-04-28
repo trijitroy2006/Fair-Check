@@ -1,6 +1,6 @@
 # ⚖️ FairCheck — AI Bias Detection Platform
 
->**Detect bias in AI decisions, automatically.** A completely free, zero-code, browser-based platform designed to identify and address discriminatory patterns in automated decision-making systems[cite: 6, 10]. 
+>**Detect bias in AI decisions, automatically.** A completely free, zero-code, browser-based platform designed to identify and address discriminatory patterns in automated decision-making systems. 
 > 
 > *Developed by Team Aura Innovators for the Google Solution Challenge 2026.*
 
