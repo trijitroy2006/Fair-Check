@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "generated": "2026-04-26T14:31:19.815Z",
+    "metric": "dp",
+    "threshold": "80%"
+  },
+  "fairnessScore": 62,
+  "records": 1200,
+  "attributes": [
+    {
+      "name": "Gender",
+      "ratio": 0.82,
+      "score": 18,
+      "severity": "high",
+      "groups": [
+        "Male",
+        "Female"
+      ],
+      "rates": [
+        72,
+        45
+      ]
+    },
+    {
+      "name": "Age",
+      "ratio": 0.68,
+      "score": 32,
+      "severity": "medium",
+      "groups": [
+        "Age <35",
+        "Age 35-50",
+        "Age >50"
+      ],
+      "rates": [
+        68,
+        58,
+        41
+      ]
+    },
+    {
+      "name": "Race",
+      "ratio": 0.74,
+      "score": 26,
+      "severity": "high",
+      "groups": [
+        "White",
+        "Black",
+        "Hispanic",
+        "Asian"
+      ],
+      "rates": [
+        71,
+        49,
+        52,
+        61
+      ]
+    },
+    {
+      "name": "Religion",
+      "ratio": 0.91,
+      "score": 9,
+      "severity": "low",
+      "groups": [
+        "Christian",
+        "Muslim",
+        "Other"
+      ],
+      "rates": [
+        65,
+        61,
+        63
+      ]
+    },
+    {
+      "name": "Disability",
+      "ratio": 0.95,
+      "score": 5,
+      "severity": "low",
+      "groups": [
+        "None",
+        "Has disability"
+      ],
+      "rates": [
+        64,
+        60
+      ]
+    }
+  ]
+}
